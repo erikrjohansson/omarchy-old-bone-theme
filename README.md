@@ -37,7 +37,7 @@ omarchy theme remove old-bone
 
 ## Wallpapers
 
-Four **2560 × 1440** wallpapers in the same scratched ink.
+Four **3840 × 2160 (4K)** wallpapers in the same scratched ink.
 
 <table>
   <tr>
