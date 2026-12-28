@@ -72,7 +72,7 @@ Each wallpaper has a short boot intro that ends on the wallpaper. They play on O
     <td align="center">The banner leads, the riders follow</td>
   </tr>
   <tr>
-    <td width="50%"><a href="backgrounds/intros/3-army-of-the-dead-old-bone.mp4"><img src="previews/intro-army.webp" alt="Boot intro: red eyes in the dark, then the dead army flashes into view"></a></td>
+    <td width="50%"><a href="backgrounds/intros/3-army-of-the-dead-old-bone.mp4"><img src="previews/intro-army.webp" alt="Boot intro: red eyes in the dark, then the dead king screams and reaches out with his army behind him"></a></td>
     <td width="50%"><a href="backgrounds/intros/4-the-long-road-old-bone.mp4"><img src="previews/intro-road.webp" alt="Boot intro: the wanderer stops, and the road and tower are drawn ahead"></a></td>
   </tr>
   <tr>
